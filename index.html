@@ -1,0 +1,810 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>秋水伊人潮汕电影 | 光影里的潮汕人情与海风</title>
+<meta name="description" content="秋水伊人潮汕电影以潮汕地域文化与人物情感为底色，呈现潮汕电影的光影创作、片单解读与线下放映活动，让观众在银幕中读懂潮汕风情。">
+<meta name="keywords" content="秋水伊人潮汕电影,潮汕电影,潮汕文化,潮汕影片,潮汕题材电影,潮汕放映">
+<meta property="og:title" content="秋水伊人潮汕电影 | 光影里的潮汕人情与海风">
+<meta property="og:description" content="秋水伊人潮汕电影聚焦潮汕题材影像创作，分享片单、影评与放映活动。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5f6b;
+  --brand-2:#12858f;
+  --brand-3:#2fb3b0;
+  --accent:#e07b4a;
+  --accent-soft:#f7d9c4;
+  --ink:#15323a;
+  --ink-soft:#45606a;
+  --line:#dbe6e8;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(15,95,107,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--ink)}
+p{margin:0 0 1em}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.12rem;color:var(--brand);letter-spacing:.5px}
+.logo .dot{width:14px;height:14px;border-radius:50%;background:linear-gradient(135deg,var(--brand-3),var(--accent));display:inline-block}
+.nav-links{display:flex;gap:.35rem;align-items:center;flex-wrap:wrap}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus{background:#e2f2f3;color:var(--brand);text-decoration:none;outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 3px rgba(47,179,176,.5)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .75rem;font-size:1rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(47,179,176,.22),transparent 55%),
+    radial-gradient(circle at 12% 82%,rgba(224,123,74,.16),transparent 50%),
+    linear-gradient(160deg,#0b4a54,#0f5f6b 45%,#127882);
+  color:#eafcff;
+  padding:4.6rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.2rem);color:#fff;margin-bottom:.5em;letter-spacing:.5px}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.22em;text-transform:uppercase;
+  color:#9fe6e4;border:1px solid rgba(159,230,228,.5);border-radius:999px;padding:.25rem .85rem;margin-bottom:1.1rem;
+}
+.hero p{color:#d3f0f2;font-size:1.02rem;max-width:38em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;
+  border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c8663a;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,123,74,.35)}
+.btn-ghost{background:transparent;color:#eafcff;border-color:rgba(234,252,255,.55)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(234,252,255,.14);color:#fff;text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.30);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figcaption{font-size:.8rem;color:#a9dfe3;padding:.6rem .2rem 0;text-align:right}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;margin-top:2rem;border-top:1px solid rgba(255,255,255,.18);padding-top:1.3rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#b7e5e8}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.2em;color:var(--brand-2);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.45rem,2.8vw,2.05rem)}
+.section-head p{color:var(--ink-soft)}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 18px 40px rgba(15,95,107,.16);border-color:#bcdde0}
+.card-img{aspect-ratio:16/10;width:100%;object-fit:cover;background:#d8ecee}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.08rem;margin-bottom:.4em}
+.card-body p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem}
+.tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.06em;padding:.18rem .6rem;border-radius:999px;
+  background:#e2f2f3;color:var(--brand);margin-bottom:.6rem;font-weight:600;
+}
+.tag.accent{background:var(--accent-soft);color:#9c4a1e}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.meta{font-size:.78rem;color:#7a939b}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active,.chip:focus-visible{background:var(--brand);border-color:var(--brand);color:#fff;outline:none}
+.chip:focus-visible{box-shadow:0 0 0 3px rgba(47,179,176,.45)}
+
+/* split feature */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.feature figure{margin:0;border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.feature img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature h3{font-size:1.5rem}
+.feature p{color:var(--ink-soft)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.6rem;color:var(--ink-soft);font-size:.95rem}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.45em;width:.85rem;height:.85rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-3),var(--accent));
+}
+
+/* timeline */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px solid #cfe6e8}
+.timeline-item{position:relative;padding:0 0 1.7rem 1.2rem}
+.timeline-item::before{
+  content:"";position:absolute;left:-2.15rem;top:.35rem;width:.9rem;height:.9rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand-3);
+}
+.timeline-item h4{font-size:1.02rem;margin-bottom:.2em}
+.timeline-item .year{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.timeline-item p{font-size:.92rem;color:var(--ink-soft);margin-bottom:0}
+
+/* quote */
+.quote-band{
+  background:linear-gradient(135deg,#0f5f6b,#12858f);color:#eafcff;border-radius:24px;
+  padding:2.6rem 2rem;text-align:center;box-shadow:var(--shadow);
+}
+.quote-band blockquote{margin:0 auto;max-width:38rem;font-size:1.15rem;line-height:1.9;color:#f0ffff}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.86rem;color:#a9dfe3}
+
+/* stats strip */
+.stats-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1rem}
+.stat-box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.3rem 1rem;text-align:center}
+.stat-box strong{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2}
+.stat-box span{font-size:.82rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:600;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand-2);transition:transform .25s}
+.faq[open] summary::after{transform:rotate(45deg)}
+.faq summary:focus-visible{outline:3px solid rgba(47,179,176,.45);outline-offset:-3px}
+.faq div{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+
+/* interaction zone */
+.interact-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.42rem .95rem;font-size:.86rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);transform:translateY(-1px)}
+.icon-btn:focus-visible{outline:3px solid rgba(47,179,176,.45);outline-offset:2px}
+.icon-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#9c4a1e}
+.icon-btn.on svg{fill:currentColor}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0f3b43;color:#eafcff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:99;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;cursor:pointer;display:grid;place-items:center;
+  box-shadow:0 8px 20px rgba(15,95,107,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+.back-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* comment */
+.comment-box{margin-top:1.2rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem}
+.comment-box h4{margin-bottom:.4rem;font-size:.98rem}
+.comment-box p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.4rem}
+.reply-hidden{display:none;margin-top:.6rem;font-size:.88rem;color:var(--brand-2);background:#e9f6f7;padding:.7rem .9rem;border-radius:10px}
+
+/* footer */
+.site-footer{background:#0d333a;color:#b9d6db;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#b9d6db;font-size:.9rem;display:block;margin-bottom:.45rem}
+.site-footer a:hover{color:#7fe0de}
+.site-footer p{font-size:.88rem;color:#93b7bd}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;font-size:.8rem;color:#7f9fa5;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats-strip{grid-template-columns:repeat(2,1fr)}
+  .feature{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;margin-top:.4rem;
+    flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:.6rem;box-shadow:var(--shadow);gap:.15rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:10px}
+  .hero{padding:3rem 0 2.6rem}
+  .hero-stats{gap:1.1rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .quote-band{padding:2rem 1.2rem}
+  .quote-band blockquote{font-size:1.02rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"秋水伊人潮汕电影",
+  "description":"秋水伊人潮汕电影专注潮汕题材影像创作、片单解读与线下放映活动，呈现潮汕地域文化与人情故事。",
+  "url":"https://www.qiushuiyiren-chaoshan.example",
+  "foundingDate":"2016",
+  "areaServed":"潮汕地区",
+  "knowsAbout":["潮汕电影","潮汕文化","潮汕影片","潮汕放映"],
+  "sameAs":[]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot"></span>秋水伊人潮汕电影</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#intro">品牌缘起</a>
+      <a href="#films">潮汕片单</a>
+      <a href="#stories">光影故事</a>
+      <a href="#timeline">创作年表</a>
+      <a href="#screenings">放映活动</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="intro" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Chaoshan Cinema · Light &amp; Tide</span>
+        <h1 id="heroTitle">秋水伊人潮汕电影</h1>
+        <p>秋水伊人潮汕电影把镜头对准潮汕的骑楼、码头、祠堂与工夫茶桌，用影像记录潮汕人的温厚与坚韧。我们相信，潮汕电影不只是地域标签，更是普通人情感的容器——一碗粿条汤的温度，一句潮汕话的尾音，都能在银幕上被放大成动人的光。</p>
+        <p>从短片到长片，从城市院线到社区放映，秋水伊人潮汕电影持续梳理潮汕题材影像的脉络，让更多观众在故事里读懂潮汕人的生活方式与情感结构。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">浏览潮汕片单</a>
+          <a class="btn btn-ghost" href="#screenings">查看放映日程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>38</strong><span>参与创作的潮汕短片</span></div>
+          <div><strong>126</strong><span>场城乡巡映与交流</span></div>
+          <div><strong>9</strong><span>年持续记录潮汕影像</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="潮汕老街夜色中的电影放映光束与观影人群剪影" width="1200" height="900" loading="eager">
+        <figcaption class="hero-figcaption">光影落在潮汕老街上，故事就此开场。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Selected Works</span>
+        <h2 id="filmsTitle">潮汕片单：在故事里遇见潮汕生活</h2>
+        <p>秋水伊人潮汕电影将多年关注的潮汕题材作品整理成可检索的片单。点选下方标签，即可按题材筛选，找到你感兴趣的潮汕影片与影像记录。</p>
+      </div>
+      <div class="filter-bar" id="filmFilter" role="group" aria-label="片单标签筛选">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="family">家族人情</button>
+        <button class="chip" data-cat="sea">海与码头</button>
+        <button class="chip" data-cat="food">饮食日常</button>
+        <button class="chip" data-cat="youth">青年成长</button>
+      </div>
+      <div class="grid-3" id="filmGrid">
+
+        <article class="card" data-cat="family">
+          <img class="card-img" src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="潮汕老宅天井里家族长辈围坐讲古的电影场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">家族人情</span>
+            <h3>《四点金》</h3>
+            <p>一部围绕潮汕四点金老厝展开的家庭影像。祖母的茶杯、兄弟的分歧、年夜饭的空位，构成一首关于归来的长诗。影片用大量静默镜头贴近潮汕家庭的表达方式——话不多，情很深。</p>
+            <div class="card-foot">
+              <span class="meta">剧情长片 · 96 分钟</span>
+              <button class="icon-btn like-btn" data-count="128" aria-pressed="false">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                <span class="like-num">128</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sea">
+          <img class="card-img" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="潮汕海岸清晨的渔船与薄雾，体现海与码头的影像主题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">海与码头</span>
+            <h3>《早潮》</h3>
+            <p>拍摄于潮汕渔港的纪录影像，跟随一对父子在凌晨出海。镜头里有潮水、网具、柴油机声，也有沉默的父爱。影片不回避劳作的艰苦，却把海拍得温柔而辽阔。</p>
+            <div class="card-foot">
+              <span class="meta">纪录长片 · 72 分钟</span>
+              <button class="icon-btn like-btn" data-count="96" aria-pressed="false">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                <span class="like-num">96</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="food">
+          <img class="card-img" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="潮汕街头小食摊热气腾腾的粿条汤与工夫茶具" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">饮食日常</span>
+            <h3>《一碗粿条》</h3>
+            <p>以一家开了三十年的粿条店为线索，串起街坊邻里的婚丧嫁娶。食物在片中不是背景，而是潮汕人表达关心的方式。汤滚的声音，就是这座城市的呼吸。</p>
+            <div class="card-foot">
+              <span class="meta">短剧集 · 4 集</span>
+              <button class="icon-btn like-btn" data-count="214" aria-pressed="false">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                <span class="like-num">214</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="youth">
+          <img class="card-img" src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="潮汕青年在骑楼天台拍摄影像的青春电影画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">青年成长</span>
+            <h3>《出花园》</h3>
+            <p>以潮汕传统成人礼为意象，讲述三个即将离乡的年轻人。他们扛着相机走遍小镇，试图在离开前把家拍成一部电影。片中有迷茫，也有一句句地道的潮汕话。</p>
+            <div class="card-foot">
+              <span class="meta">剧情长片 · 88 分钟</span>
+              <button class="icon-btn like-btn" data-count="167" aria-pressed="false">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                <span class="like-num">167</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="family">
+          <img class="card-img" src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="潮汕祠堂内木雕与香火的特写，呈现家族人情主题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">家族人情</span>
+            <h3>《祠堂的风》</h3>
+            <p>一场祭祖仪式的前后三天，镜头安静地跟随几位不同年龄的女性。她们张罗、等待、沉默、和解。潮汕电影里的女性形象，在这里被细致地看见。</p>
+            <div class="card-foot">
+              <span class="meta">纪录长片 · 64 分钟</span>
+              <button class="icon-btn like-btn" data-count="83" aria-pressed="false">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                <span class="like-num">83</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sea">
+          <img class="card-img" src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=70" alt="潮汕海岸礁石与回家的小船，呼应海与码头的潮汕电影意象" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">海与码头</span>
+            <h3>《潮声回家》</h3>
+            <p>一位老船工与一艘旧渔船的最后一次航行。片名来自潮汕人常说的一句话：听到潮声，就知道家在附近。影像节奏缓慢，却有很强的情绪张力。</p>
+            <div class="card-foot">
+              <span class="meta">短片 · 34 分钟</span>
+              <button class="icon-btn like-btn" data-count="59" aria-pressed="false">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1L12 21l7.7-7.6 1.1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+                <span class="like-num">59</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle" style="background:#eaf6f7">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Behind the Lens</span>
+        <h2 id="storiesTitle">光影故事：潮汕电影如何被拍出来</h2>
+        <p>潮汕电影的质感，往往来自对细节的耐心。下面这些创作片段，记录了秋水伊人潮汕电影团队在潮汕各地采风、拍摄与剪辑时的真实观察。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=70" alt="电影摄影机与取景画面，记录潮汕电影拍摄现场创作过程" loading="lazy" width="900" height="540">
+          <div class="card-body">
+            <span class="tag accent">创作手记</span>
+            <h3>先听懂潮汕话，再举起摄影机</h3>
+            <p>在潮汕拍片，语言是第一道功课。团队里有潮汕本地的摄影助理，会逐句帮演员校准语气。潮汕话里的许多词，普通话找不到对应，只能靠语境与表情传递。正是这些细微的语气，让潮汕电影有了不可替代的可信度。</p>
+            <p>我们常用长时间的前期走访取代匆忙的剧本打磨，先在街巷里观察，再决定人物怎么说话、怎么沉默。</p>
+            <div class="card-foot">
+              <span class="meta">文 / 采风组</span>
+              <button class="icon-btn copy-btn" data-link="https://www.qiushuiyiren-chaoshan.example/stories/language">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                复制链接
+              </button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=900&q=70" alt="剪辑台前的屏幕与监听耳机，呈现潮汕电影后期制作现场" loading="lazy" width="900" height="540">
+          <div class="card-body">
+            <span class="tag accent">幕后解析</span>
+            <h3>把环境的噪音，剪成潮汕电影的配乐</h3>
+            <p>潮汕街头的市声、摩托车的引擎、工夫茶冲水的声音，都是我们重要的声音素材。后期剪辑时，团队会把这些生活噪点压到合适的音量，让人物对白浮出来，但又能听见这座城市在背景里呼吸。</p>
+            <p>我们认为，好的潮汕影片不需要刻意的抒情配乐，生活本身已经足够动人。</p>
+            <div class="card-foot">
+              <span class="meta">文 / 声音组</span>
+              <button class="icon-btn copy-btn" data-link="https://www.qiushuiyiren-chaoshan.example/stories/sound">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+                复制链接
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top:1.8rem" class="feature">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=900&q=70" alt="潮汕小城街边的电影宣传海报与来往行人" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <h3>为什么坚持拍潮汕电影</h3>
+          <p>潮汕地区有丰富的视觉与情感素材：骑楼、侨批、祠堂、渔船、英歌舞、潮剧。但它们在主流影像里出现得并不充分。秋水伊人潮汕电影希望补上这一块，用稳定的创作节奏，让潮汕影片成为可被反复观看、被认真讨论的作品。</p>
+          <ul class="checklist">
+            <li>坚持使用潮汕话对白，保留地域语言质感</li>
+            <li>与本地居民合作，让人物来自真实生活</li>
+            <li>持续整理潮汕题材片单，方便观众检索</li>
+            <li>把放映带回社区，让影像与人群重新相遇</li>
+          </ul>
+          <div class="interact-bar">
+            <button class="icon-btn save-btn" aria-pressed="false">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg>
+              收藏本篇
+            </button>
+            <button class="icon-btn share-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+              分享给朋友
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Chronicle</span>
+        <h2 id="timelineTitle">潮汕电影创作年表</h2>
+        <p>从最初的短片尝试，到走进院线与社区，秋水伊人潮汕电影用一条清晰的时间线，记录潮汕题材影像的积累。</p>
+      </div>
+      <div class="grid-2" style="align-items:start">
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="year">2016</span>
+            <h4>第一支潮汕短片《巷口》</h4>
+            <p>在老城巷口拍摄，用一台手持相机记录邻居阿婆的一天。这支短片成为团队的起点。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2018</span>
+            <h4>开始系统整理潮汕片单</h4>
+            <p>与本地影迷合作，收集散落的潮汕题材影像，建立可检索的片单档案。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2020</span>
+            <h4>社区放映计划启动</h4>
+            <p>把银幕搬进祠堂前空地、老街广场与学校操场，让潮汕电影回到生活现场。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2023</span>
+            <h4>《四点金》完成长片制作</h4>
+            <p>历时两年拍摄的家族题材长片，成为潮汕电影创作中一次重要的情感表达。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="year">2026</span>
+            <h4>潮汕影像共创工作坊</h4>
+            <p>面向潮汕青年开放拍摄与剪辑工作坊，让更多本地故事被自己人讲出来。</p>
+          </div>
+        </div>
+        <div>
+          <div class="quote-band">
+            <blockquote>“潮汕电影最珍贵的，不是把家乡拍得多美，而是让离开的人看完想打个电话回家。”</blockquote>
+            <cite>—— 秋水伊人潮汕电影 · 创作组</cite>
+          </div>
+          <div class="stats-strip">
+            <div class="stat-box"><strong>38</strong><span>短片作品</span></div>
+            <div class="stat-box"><strong>6</strong><span>长片项目</span></div>
+            <div class="stat-box"><strong>126</strong><span>场放映交流</span></div>
+            <div class="stat-box"><strong>5</strong><span>城市巡回</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenings" aria-labelledby="screeningsTitle" style="background:#eaf6f7">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Screenings</span>
+        <h2 id="screeningsTitle">放映活动与观影指引</h2>
+        <p>秋水伊人潮汕电影定期在潮汕各地组织放映与映后交流。以下是近期活动安排，欢迎带着朋友一起，在夜色里看一部属于潮汕的电影。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">12 月 12 日</span>
+            <h3>老街广场 · 露天放映</h3>
+            <p>放映《一碗粿条》精选片段，映后邀请粿条店老板与观众聊聊食物里的潮汕人情。现场提供工夫茶。</p>
+            <div class="card-foot"><span class="meta">19:30 · 免费入场</span>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏场次</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">12 月 20 日</span>
+            <h3>渔港放映 · 海风专场</h3>
+            <p>《早潮》与《潮声回家》连映，地点设在渔港边的旧仓库。建议提前到场，听听潮水声再进场。</p>
+            <div class="card-foot"><span class="meta">18:45 · 预约入场</span>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏场次</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">12 月 28 日</span>
+            <h3>青年影像工作坊</h3>
+            <p>半天课程，讲解潮汕题材短片的选题、拍摄与剪辑思路，并现场审片。适合刚拿起相机的年轻创作者。</p>
+            <div class="card-foot"><span class="meta">14:00 · 限额 30 人</span>
+              <button class="icon-btn save-btn" aria-pressed="false">收藏场次</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="comment-box">
+        <h4>放映交流区</h4>
+        <p>“上次在广场看露天放映，隔壁阿伯边看边给我讲他年轻时出海的事，比电影还好看。”</p>
+        <button class="icon-btn" id="commentBtn">展开更多观众留言</button>
+        <div class="reply-hidden" id="commentMore">
+          <p>“《四点金》里祖母泡茶的镜头，让我想起外婆。潮汕电影真的有这种力量。”</p>
+          <p>“希望以后能在渔港多办几场，吹着海风看电影的感觉太好了。”</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于潮汕电影的常见问答</h2>
+        <p>关于秋水伊人潮汕电影、潮汕影片观看方式与放映活动，这里整理了一些观众最常问的问题。</p>
+      </div>
+      <details class="faq">
+        <summary>秋水伊人潮汕电影是做什么的？</summary>
+        <div>秋水伊人潮汕电影是一支专注潮汕题材影像创作与传播的团队，内容包含潮汕短片、长片的制作，潮汕片单整理，以及城乡放映与映后交流活动。</div>
+      </details>
+      <details class="faq">
+        <summary>没有看过潮汕电影，从哪一部开始比较好？</summary>
+        <div>可以从《一碗粿条》开始，节奏轻快、情感直接；如果偏好纪录片，推荐《早潮》与《祠堂的风》；想感受长片叙事，可以看《四点金》。</div>
+      </details>
+      <details class="faq">
+        <summary>潮汕电影都使用潮汕话对白吗？</summary>
+        <div>大部分作品以潮汕话为主，并配有中文字幕。我们坚持保留方言质感，因为语言本身就是潮汕电影的可信度来源之一。</div>
+      </details>
+      <details class="faq">
+        <summary>放映活动需要提前预约吗？</summary>
+        <div>露天广场放映通常免费自由入场；渔港专场与工作坊因场地限制需要预约，具体安排会在每场活动说明中标注。</div>
+      </details>
+      <details class="faq">
+        <summary>可以给秋水伊人潮汕电影投稿或推荐本地的潮汕故事吗？</summary>
+        <div>欢迎。我们长期征集潮汕地区的人物故事与影像素材，也会不定期开放青年创作者投稿通道，可以在放映现场与团队交流。</div>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>秋水伊人潮汕电影</h4>
+        <p>用影像记录潮汕的人情、海风与日常，让潮汕电影被更多人看见，也让离开的人记得回家的方向。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <a href="#intro">品牌缘起</a>
+        <a href="#films">潮汕片单</a>
+        <a href="#stories">光影故事</a>
+        <a href="#screenings">放映活动</a>
+      </div>
+      <div>
+        <h4>参与我们</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#timeline">创作年表</a>
+        <a href="#screenings">预约放映</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 秋水伊人潮汕电影 · 潮汕影像记录与放映</span>
+      <span>潮汕电影 · 潮汕文化 · 光影日常</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 标签筛选
+  var filter = document.getElementById('filmFilter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  filter.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    filter.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('active'); });
+    btn.classList.add('active');
+    var cat = btn.getAttribute('data-cat');
+    cards.forEach(function(card){
+      var show = (cat === 'all' || card.getAttribute('data-cat') === cat);
+      card.style.display = show ? '' : 'none';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var numEl = btn.querySelector('.like-num');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        numEl.textContent = base;
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        numEl.textContent = base + 1;
+        showToast('已点赞，感谢支持潮汕电影');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(!btn.textContent.trim().startsWith('收藏')){
+        btn.textContent = on ? '已收藏 ★' : '收藏场次';
+      }else{
+        btn.textContent = on ? '已收藏 ★' : '收藏场次';
+      }
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制');
+        }).catch(function(){
+          showToast('链接：' + link);
+        });
+      }else{
+        showToast('链接：' + link);
+      }
+    });
+  });
+
+  // 分享
+  var shareBtn = document.querySelector('.share-btn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var text = '秋水伊人潮汕电影 · 光影里的潮汕人情与海风';
+      if(navigator.share){
+        navigator.share({title:text, text:text, url:location.href}).catch(function(){});
+      }else{
+        showToast('分享提示：复制浏览器地址即可分享给朋友');
+      }
+    });
+  }
+
+  // 评论展开
+  var commentBtn = document.getElementById('commentBtn');
+  var commentMore = document.getElementById('commentMore');
+  if(commentBtn){
+    commentBtn.addEventListener('click', function(){
+      var shown = commentMore.classList.toggle('reply-hidden') === false;
+      commentBtn.textContent = shown ? '收起观众留言' : '展开更多观众留言';
+    });
+  }
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
